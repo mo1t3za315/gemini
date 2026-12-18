@@ -1,0 +1,6 @@
+{
+  "name": "ConfigHub - Public Config Aggregator",
+  "description": "Aggregator and manager of public V2Ray, VLESS, VMess, Trojan, and Hysteria configs with AI assistant, TTS audio guides, and custom node artwork.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
